@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "automatyzacja-lab3"
+version = "0.1.0"
+description = "Simple Python CLI project with tests and CI."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "black==25.1.0",
+    "pylint==3.3.7",
+    "pytest==8.4.0",
+]
+
+[project.scripts]
+text-tool = "text_tool.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["text_tool*"]
+
+[tool.black]
+line-length = 88
+target-version = ["py312"]
+
+[tool.pylint.main]
+py-version = "3.12"
+recursive = true
+persistent = false
+
+[tool.pylint.format]
+max-line-length = 88
+
+[tool.pylint.messages_control]
+disable = [
+    "missing-function-docstring",
+]
