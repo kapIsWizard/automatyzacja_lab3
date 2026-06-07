@@ -17,6 +17,8 @@ Utworzenie srodowiska wirtualnego i instalacja zaleznosci:
 bash scripts/create_venv.sh
 ```
 
+Skrypt instaluje zaleznosci z `requirements.txt`.
+
 Uruchomienie programu:
 
 ```bash

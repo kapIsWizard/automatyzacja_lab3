@@ -20,4 +20,4 @@ PY
 
 "${PYTHON_BIN}" -m venv --clear "${VENV_DIR}"
 "${VENV_DIR}/bin/python" -m pip install --upgrade pip
-"${VENV_DIR}/bin/python" -m pip install -e ".[dev]"
+"${VENV_DIR}/bin/python" -m pip install -r requirements.txt
